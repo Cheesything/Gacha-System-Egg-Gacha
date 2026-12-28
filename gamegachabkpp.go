@@ -76,13 +76,13 @@ func main() {
 
 				rarity = "EPIC"
 				eggs = epic[rand.Intn(len(epic))]
-				line = "	wanjay mayan"
+				line = "	hoki tuh"
 
 			} else {
 
 				rarity = "LEGENDARY"
 				eggs = legendary[rand.Intn(len(legendary))]
-				line = "	hoki tuh"
+				line = "	mantap"
 			}
 			// untuk masukin ke inventori
 			inventory = append(inventory, eggs)
@@ -115,10 +115,10 @@ func main() {
 
 			coins += 100
 
-			fmt.Println("Selamat anda terbukti pejudi handal! +100 Coins telah ditambahkan ke akun anda.")
-			fmt.Println("Saldo:", coins, "Ngutangnya jangan kebanyakan bang")
+			fmt.Println("+100 Coins telah ditambahkan ke akun anda.")
+			fmt.Println("Saldo:", coins, "Seseru itukah gamenya?")
 			if coins > 100 {
-				fmt.Println("Buset rakus")
+				fmt.Println("jgn rakus gt dong")
 			}
 
 		case 4:
@@ -126,7 +126,7 @@ func main() {
 			return
 
 		default:
-			fmt.Println("\ninya ssiesuai angka pilihan oy")
+			fmt.Println("\isinya sesuai angka pilihan oy")
 		}
 	}
 }
