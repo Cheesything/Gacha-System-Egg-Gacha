@@ -15,7 +15,7 @@ func main() {
 	inventory := []string{}
 
 	// egg lists yyyy
-	zong := []string{"Rotten, Poo Poo"}
+	zong := []string{"Rotten", "Poo Poo"}
 	common := []string{"Normal", "Bronze"}
 	rare := []string{"Silver"}
 	epic := []string{"Golden"}
